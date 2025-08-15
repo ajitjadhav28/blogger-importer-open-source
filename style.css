@@ -1,0 +1,6 @@
+.blogger-importer-wrap { max-width: 600px; background: #fff; padding: 2em 2em 1em 2em; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); }
+.blogger-importer-wrap h1 { margin-top: 0; }
+.blogger-importer-wrap label { font-weight: bold; }
+.blogger-importer-wrap input[type="file"] { margin-bottom: 1em; }
+.blogger-importer-wrap select { min-width: 200px; }
+.blogger-importer-wrap .button-primary { margin-top: 1em; }
